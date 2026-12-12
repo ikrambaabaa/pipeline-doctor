@@ -4,6 +4,7 @@
 !.env.example
 logs/
 pgdata/
+data/tmp/
 __pycache__/
 *.pyc
 .venv/
@@ -13,3 +14,4 @@ Thumbs.db
 .idea/
 .vscode/
 '@ | Set-Content -Encoding ascii .gitignore
+git add .gitignore
