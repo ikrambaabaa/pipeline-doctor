@@ -1,0 +1,201 @@
+cis,denomination,forme,voie,date_amm,prix_eur
+60000001,Ibuprofene 250 mg,gélule,inhalée,2000-12-09,51.7
+60000002,Voltarene 1000 mg,comprimé,orale,2023-09-03,9.55
+60000003,Doliprane 250 mg,pommade,cutanée,2007-09-20,8.86
+60000004,Atorvastatine 100 mg,gélule,inhalée,2018-05-26,18.8
+60000005,Metformine 500 mg,comprimé,orale,2008-03-07,34.68
+60000006,Spasfon 100 mg,sirop,inhalée,2011-06-20,31.32
+60000007,Spasfon 500 mg,pommade,orale,2012-02-18,11.3
+60000008,Metformine 500 mg,comprimé,orale,2001-11-08,56.81
+60000009,Aspirine 500 mg,gélule,cutanée,2012-05-15,69.52
+60000010,Ramipril 100 mg,pommade,inhalée,2021-05-23,29.39
+60000011,Ventoline 1000 mg,solution buvable,inhalée,2023-04-06,99999.0
+60000012,Atorvastatine 100 mg,gélule,orale,2007-11-11,55.52
+60000013,Ibuprofene 500 mg,gélule,inhalée,2012-05-03,64.7
+60000014,Spasfon 250 mg,gélule,inhalée,2020-08-05,40.69
+60000015,Levothyrox 1000 mg,solution buvable,orale,2008-12-19,45.57
+60000016,Efferalgan 100 mg,comprimé,orale,2004-09-16,79.79
+60000017,Efferalgan 1000 mg,sirop,inhalée,2021-07-20,50.75
+60000018,Atorvastatine 100 mg,comprimé,inhalée,2016-05-18,79.7
+60000019,Aspirine 500 mg,comprimé,cutanée,2024-05-25,70.96
+60000020,Ramipril 500 mg,pommade,orale,2014-01-24,35.63
+60000021,Atorvastatine 250 mg,gélule,cutanée,2003-11-10,41.35
+60000022,Voltarene 500 mg,sirop,orale,2017-09-01,61.36
+60000023,Doliprane 250 mg,pommade,orale,2011-05-08,10.28
+60000024,Augmentin 250 mg,gélule,inhalée,2015-02-25,8.22
+60000025,Augmentin 1000 mg,gélule,inhalée,2017-03-09,38.81
+60000026,Spasfon 1000 mg,solution buvable,cutanée,2022-04-23,60.79
+60000027,Ibuprofene 100 mg,solution buvable,orale,2014-02-08,72.12
+60000028,Doliprane 100 mg,comprimé,orale,2007-10-08,47.68
+60000029,Augmentin 250 mg,solution buvable,inhalée,2001-06-03,6.79
+60000030,Ramipril 1000 mg,gélule,cutanée,2017-03-24,39.61
+60000031,Aspirine 1000 mg,solution buvable,cutanée,2006-02-04,64.89
+60000032,Aspirine 100 mg,comprimé,cutanée,2023-01-22,33.77
+60000033,Ibuprofene 1000 mg,gélule,cutanée,2003-04-07,58.66
+60000034,  Ramipril 100 mg  ,sirop,inhalée,2014-04-28,15.9
+60000035,Doliprane 100 mg,gélule,orale,2020-09-27,9.19
+60000036,Levothyrox 100 mg,gélule,cutanée,2015-04-28,33.4
+60000037,Metformine 1000 mg,solution buvable,cutanée,2012-05-26,1.67
+60000038,Omeprazole 1000 mg,gélule,orale,2023-09-22,56.18
+60000039,Augmentin 100 mg,solution buvable,orale,2001-10-24,24.79
+60000040,Augmentin 250 mg,comprimé,inhalée,2015-09-28,5.44
+60000041,Efferalgan 250 mg,sirop,orale,2005-02-20,7.79
+60000042,Voltarene 100 mg,pommade,orale,2018-04-19,75.42
+60000043,Smecta 500 mg,gélule,inhalée,2018-10-17,34.41
+60000044,Amoxicilline 500 mg,sirop,cutanée,2007-05-13,57.72
+60000045,Voltarene 100 mg,comprimé,inhalée,2002-01-15,74.43
+60000046,Ramipril 100 mg,gélule,cutanée,2008-03-12,18.23
+60000047,Spasfon 100 mg,pommade,cutanée,2014-09-23,23.87
+60000048,Efferalgan 100 mg,pommade,orale,2003-03-09,74.64
+60000049,Smecta 250 mg,solution buvable,inhalée,2019-04-23,22.88
+60000050,Levothyrox 500 mg,comprimé,orale,2001-02-21,39.85
+60000051,Amoxicilline 1000 mg,pommade,inhalée,2004-11-09,27.68
+60000052,Ramipril 250 mg,pommade,orale,2000-02-03,35.07
+60000053,Levothyrox 250 mg,comprimé,cutanée,2018-09-05,67.02
+60000054,Aspirine 250 mg,comprimé,cutanée,2001-06-07,30.13
+60000055,Amoxicilline 250 mg,gélule,orale,2013-10-24,62.74
+60000056,Ramipril 500 mg,sirop,inhalée,2000-03-24,70.69
+60000057,Metformine 100 mg,sirop,orale,2007-05-06,69.33
+60000058,Ramipril 1000 mg,solution buvable,cutanée,2007-04-27,87500.0
+60000059,Aspirine 250 mg,sirop,cutanée,2007-04-01,65.91
+60000060,Aspirine 1000 mg,pommade,cutanée,2002-05-12,23.37
+60000061,Voltarene 500 mg,comprimé,orale,2003-05-06,75.23
+60000062,Smecta 1000 mg,pommade,inhalée,2011-12-26,48.33
+60000063,Doliprane 1000 mg,comprimé,inhalée,2018-04-09,10.58
+60000064,Omeprazole 250 mg,solution buvable,cutanée,2017-11-24,74.16
+60000065,Smecta 100 mg,solution buvable,inhalée,2021-06-20,6.99
+60000066,Omeprazole 500 mg,pommade,orale,2013-06-13,25.78
+60000067,Omeprazole 250 mg,pommade,inhalée,2021-07-22,16.56
+60000068,Spasfon 250 mg,sirop,inhalée,2017-01-10,25.12
+60000069,Ventoline 250 mg,pommade,cutanée,2010-08-15,49.12
+60000070,Efferalgan 500 mg,pommade,inhalée,2023-03-22,63.81
+60000071,Metformine 250 mg,solution buvable,orale,2010-02-27,51.19
+60000072,Ibuprofene 1000 mg,pommade,orale,2004-01-02,64.82
+60000073,Omeprazole 1000 mg,sirop,cutanée,2020-10-07,37.25
+60000074,Ramipril 100 mg,sirop,orale,2020-12-01,20.65
+60000075,Doliprane 250 mg,comprimé,cutanée,2022-09-15,15.31
+60000076,Augmentin 500 mg,sirop,inhalée,2014-11-17,11.97
+60000077,Ramipril 1000 mg,gélule,inhalée,2016-07-27,65.48
+60000078,Ibuprofene 500 mg,pommade,cutanée,2014-05-25,69.13
+60000079,Omeprazole 500 mg,gélule,cutanée,2008-08-03,50.7
+60000080,Amoxicilline 250 mg,sirop,inhalée,2017-02-05,27.86
+60000081,Levothyrox 500 mg,pommade,cutanée,2006-02-14,13.5
+60000082,Ramipril 100 mg,pommade,cutanée,2006-07-13,34.14
+60000083,Levothyrox 1000 mg,pommade,inhalée,2011-05-25,38.94
+60000084,Ibuprofene 500 mg,sirop,cutanée,2019-04-16,59.17
+60000085,Metformine 1000 mg,gélule,cutanée,2010-11-22,3.78
+60000086,Ramipril 1000 mg,pommade,inhalée,2019-09-01,73.68
+60000087,Amoxicilline 1000 mg,gélule,orale,2002-11-14,53.55
+60000088,Smecta 500 mg,sirop,cutanée,2010-04-15,21.92
+60000089,Efferalgan 1000 mg,comprimé,inhalée,2013-05-27,60.53
+60000090,Efferalgan 100 mg,comprimé,orale,2011-04-21,43.84
+60000091,Ibuprofene 250 mg,sirop,inhalée,2000-10-05,17.15
+60000092,Spasfon 500 mg,gélule,inhalée,2006-08-23,10.48
+60000093,Metformine 250 mg,solution buvable,orale,2023-12-04,49.17
+60000094,Ramipril 1000 mg,sirop,inhalée,2009-10-22,46.93
+60000095,Aspirine 250 mg,comprimé,inhalée,2018-12-27,17.07
+60000096,Efferalgan 100 mg,solution buvable,inhalée,2021-10-26,62.14
+60000097,Aspirine 500 mg,comprimé,cutanée,2011-02-17,35.13
+60000098,Aspirine 1000 mg,gélule,cutanée,2003-07-12,66.05
+60000099,Voltarene 1000 mg,sirop,cutanée,2016-11-09,15.33
+60000100,Atorvastatine 250 mg,comprimé,cutanée,2018-05-11,66.32
+60000101,Voltarene 1000 mg,solution buvable,orale,2007-08-19,70.71
+60000102,Ibuprofene 500 mg,solution buvable,cutanée,2010-03-16,40.3
+60000103,Augmentin 100 mg,pommade,orale,2019-12-09,23.45
+60000104,Augmentin 250 mg,sirop,inhalée,2023-07-16,8.22
+60000105,Spasfon 250 mg,sirop,inhalée,2014-01-03,57.38
+60000106,Ventoline 500 mg,sirop,inhalée,2021-10-12,20.6
+60000107,Spasfon 500 mg,solution buvable,orale,2011-12-15,44.71
+60000108,Omeprazole 250 mg,gélule,orale,2006-06-04,10.97
+60000109,Metformine 500 mg,comprimé,orale,2008-12-19,59.48
+60000110,Doliprane 250 mg,solution buvable,orale,2011-03-10,24.76
+60000111,Amoxicilline 1000 mg,comprimé,orale,2017-05-23,77.98
+60000112,Smecta 250 mg,comprimé,cutanée,2015-08-15,46.56
+60000113,Efferalgan 1000 mg,sirop,orale,2015-02-27,75.37
+60000114,Amoxicilline 500 mg,comprimé,orale,2021-01-05,46.8
+60000115,Voltarene 250 mg,pommade,cutanée,2024-07-20,10.8
+60000116,Voltarene 1000 mg,solution buvable,inhalée,2014-05-28,36.87
+60000117,Metformine 250 mg,gélule,cutanée,2019-12-04,50.25
+60000118,Augmentin 100 mg,gélule,orale,2005-04-06,53.34
+60000119,Spasfon 100 mg,gélule,cutanée,2022-10-16,33.57
+60000120,Aspirine 250 mg,solution buvable,inhalée,2022-08-03,57.0
+60000121,Augmentin 250 mg,gélule,cutanée,2006-07-04,
+60000122,Metformine 500 mg,pommade,inhalée,2002-01-06,66.39
+60000123,Ventoline 500 mg,sirop,cutanée,2009-08-04,66.2
+60000124,Voltarene 100 mg,sirop,inhalée,2015-08-03,40.79
+60000125,Ibuprofene 100 mg,solution buvable,inhalée,2008-01-03,26.8
+60000126,Augmentin 1000 mg,solution buvable,orale,2024-03-16,4.66
+60000127,Ventoline 100 mg,sirop,cutanée,2013-11-27,79.76
+60000128,Atorvastatine 250 mg,solution buvable,cutanée,2010-11-04,33.56
+60000129,Atorvastatine 100 mg,sirop,orale,2009-11-13,55.95
+60000130,Levothyrox 100 mg,pommade,cutanée,2010-02-25,26.19
+60000131,Voltarene 1000 mg,sirop,orale,2006-09-12,33.94
+60000132,Ventoline 1000 mg,comprimé,orale,2017-03-10,17.48
+60000133,Amoxicilline 500 mg,pommade,orale,2019-04-23,77.89
+60000134,Ramipril 100 mg,sirop,orale,2002-04-27,44.85
+60000135,Spasfon 500 mg,sirop,cutanée,2004-08-23,52.35
+60000136,Amoxicilline 1000 mg,gélule,inhalée,2007-08-18,78.45
+60000137,Metformine 1000 mg,solution buvable,inhalée,2004-02-09,41.4
+60000138,Spasfon 1000 mg,gélule,cutanée,2000-05-24,22.47
+60000139,Metformine 1000 mg,sirop,cutanée,2011-06-18,43.78
+60000140,Levothyrox 250 mg,sirop,orale,2022-04-19,69.76
+60000141,Levothyrox 1000 mg,gélule,cutanée,2015-12-26,26.48
+60000142,Smecta 100 mg,sirop,orale,2004-09-19,77.24
+60000143,Amoxicilline 1000 mg,gélule,orale,2014-01-24,42.79
+60000144,Omeprazole 1000 mg,comprimé,cutanée,2008-06-20,38.36
+60000145,Aspirine 1000 mg,pommade,orale,2017-07-11,68.41
+60000146,Ramipril 500 mg,gélule,inhalée,2007-11-22,49.97
+60000147,Atorvastatine 100 mg,sirop,orale,2003-11-23,8.59
+60000148,Metformine 100 mg,solution buvable,cutanée,2000-01-11,55.98
+60000149,Levothyrox 250 mg,gélule,orale,2004-04-17,30.93
+60000150,Ibuprofene 1000 mg,pommade,orale,2012-10-22,7.7
+60000151,Spasfon 100 mg,sirop,cutanée,not-a-date,19.73
+60000152,Smecta 500 mg,sirop,inhalée,2005-02-15,54.69
+60000153,Atorvastatine 1000 mg,comprimé,orale,2009-04-13,21.13
+60000154,Omeprazole 500 mg,comprimé,inhalée,2011-10-10,31.44
+60000155,Aspirine 100 mg,pommade,inhalée,2000-10-28,32.57
+60000156,Metformine 500 mg,gélule,inhalée,2009-04-20,40.49
+60000157,Omeprazole 250 mg,comprimé,inhalée,2008-11-25,16.43
+60000158,Voltarene 500 mg,gélule,orale,2009-08-02,52.24
+60000159,Amoxicilline 250 mg,gélule,inhalée,2010-12-14,72.91
+60000160,Ramipril 500 mg,gélule,cutanée,2011-09-17,70.3
+60000161,Atorvastatine 500 mg,comprimé,cutanée,2015-05-24,73.25
+60000162,Aspirine 1000 mg,pommade,cutanée,2004-04-28,77.09
+60000163,Augmentin 100 mg,sirop,cutanée,2012-01-09,8.59
+60000164,Levothyrox 500 mg,comprimé,inhalée,2021-05-19,54.32
+60000165,Smecta 250 mg,comprimé,inhalée,2000-10-18,19.86
+60000166,Levothyrox 100 mg,gélule,orale,2022-05-21,66.17
+60000167,Efferalgan 250 mg,pommade,orale,2009-08-04,75.78
+60000168,Omeprazole 1000 mg,pommade,inhalée,2011-11-24,32.01
+60000169,Atorvastatine 1000 mg,pommade,cutanée,2013-11-04,58.54
+60000170,Smecta 250 mg,sirop,cutanée,2008-01-23,75.22
+60000171,Smecta 500 mg,comprimé,cutanée,2011-02-22,76.12
+60000172,Aspirine 250 mg,pommade,orale,2003-08-03,23.16
+60000173,Metformine 250 mg,comprimé,inhalée,2010-04-05,5.47
+60000174,Metformine 250 mg,pommade,orale,2006-04-11,17.76
+60000175,Spasfon 250 mg,comprimé,inhalée,2004-03-18,23.27
+60000176,Metformine 250 mg,pommade,cutanée,2004-01-12,69.52
+60000177,Omeprazole 1000 mg,pommade,orale,2008-01-05,2.74
+60000178,Smecta 100 mg,sirop,inhalée,2015-08-25,60.03
+60000179,Metformine 500 mg,sirop,inhalée,2019-01-24,18.89
+60000180,Levothyrox 1000 mg,comprimé,cutanée,2001-08-28,77.18
+60000181,Smecta 250 mg,comprimé,orale,2014-02-03,57.42
+60000182,Omeprazole 500 mg,sirop,inhalée,2020-10-18,23.09
+60000183,Levothyrox 100 mg,comprimé,inhalée,2014-09-20,43.15
+60000184,Atorvastatine 250 mg,sirop,cutanée,2024-09-24,52.6
+60000185,Ventoline 1000 mg,sirop,inhalée,2013-06-27,71.22
+60000186,Spasfon 500 mg,gélule,inhalée,2013-06-22,8.96
+60000187,Efferalgan 100 mg,sirop,orale,2002-02-27,73.95
+60000188,Doliprane 500 mg,comprimé,cutanée,2011-03-18,59.95
+60000189,Ramipril 100 mg,solution buvable,inhalée,2021-07-28,29.26
+60000190,Ibuprofene 250 mg,sirop,orale,2003-10-17,26.03
+60000191,Efferalgan 500 mg,pommade,orale,2011-09-12,68.01
+60000192,Aspirine 100 mg,pommade,inhalée,2017-10-20,64.87
+60000193,Spasfon 500 mg,solution buvable,cutanée,2008-01-06,66.61
+60000194,Levothyrox 100 mg,gélule,inhalée,2004-10-22,1.98
+60000195,Augmentin 250 mg,sirop,cutanée,2000-02-24,51.2
+60000196,Omeprazole 500 mg,pommade,inhalée,2005-06-10,37.11
+60000197,Metformine 100 mg,comprimé,cutanée,2001-03-06,8.17
+60000198,Ventoline 1000 mg,solution buvable,orale,2013-08-20,36.28
+60000199,Efferalgan 500 mg,pommade,cutanée,2003-06-14,60.76
+60000200,Levothyrox 100 mg,comprimé,orale,2009-01-08,42.86

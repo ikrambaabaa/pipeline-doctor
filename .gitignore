@@ -1,0 +1,15 @@
+@'
+.env
+*.env
+!.env.example
+logs/
+pgdata/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+'@ | Set-Content -Encoding ascii .gitignore
